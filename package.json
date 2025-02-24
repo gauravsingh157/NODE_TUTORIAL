@@ -1,0 +1,24 @@
+{
+  "name": "node_tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/gauravsingh157/NODE_TUTORIAL#readme",
+  "bugs": {
+    "url": "https://github.com/gauravsingh157/NODE_TUTORIAL/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gauravsingh157/NODE_TUTORIAL.git"
+  },
+  "license": "ISC",
+  "author": "GAURAV SINGH",
+  "type": "commonjs",
+  "main": "for.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemon": "^3.1.9"
+  }
+}
